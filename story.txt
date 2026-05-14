@@ -1,0 +1,14 @@
+The Python programming language is widely used in data science, web development, 
+and automation. Python is known for its simple and readable syntax. 
+Many beginners start learning Python because it is easy to understand.
+
+Data analysis with Python is very popular. Libraries like pandas and numpy 
+make data processing much easier. Machine learning is also possible with 
+Python using scikit-learn and tensorflow.
+
+This is a sample text file created for the text file analyzer project. 
+It contains more than 10 lines so it meets the project requirement. 
+We are testing word frequency and character frequency functions.
+
+Python is awesome. Python is powerful. Python is fun to learn.
+I love coding in Python every single day.
